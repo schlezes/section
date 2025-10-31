@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+    <meta charset="utf-8">
+        <!-- scale for smart phone -->
+    <meta name="viewport" content="width=device-width">
+    <meta name="viewport" content="initial-scale=1.0">
+
+  <link rel="stylesheet" type="text/css" href="section.css">
+<html>
+<body>
+    <div id="header">
+    <h1>Section tag example</h1>
+    </div>
+    <div id="menu">
+        Here is a sample of the use of the HTML section tag.  Two sections with an image and a paragraph of some description of the image.
+    </div>
+
+<div class='lime'>
+<section id="test">
+    <img class="image_left" src="4.jpg" >
+    <h2>Image_left</h2>
+    <p>
+        This is the first section tag for this page.
+    </p>
+    <p>
+        The description dialog wraps around the image per the css.
+    </p>
+    <p>
+        Each image is a simple jpg type image of original size 400 pixels by 300 pixels.  The purpose of this page is to render the sections correctly regardless of the clientWidth viewing area.
+    </p>
+    <p>
+        The image css property is set to occupy 60 % of the viewport width. The text is set to wrap around the image per the css with any downsizing of the page.
+    </p>
+    <p>
+        Using inspect element, this page can be reduced to about 150 pixels clientWidth and still render to the section correctly.  At 150 pixels and less there will be overflow with the h1 tag at this juncture.
+    </p>
+    <p>
+        With JavaScript, the image property height and section height property height are compared so that when the image height exceeds the section height, the section height property will correct to equal the image height property.
+    </p>
+    <p>
+       Therefore, the footer div will always render below the section container.
+    </p>
+    </section>
+
+    <section id="last">
+    <img class="image_right" src="2.jpg" >
+    <h2>Image_right</h2>
+    <p>
+    This is the second HTML section for this page.
+    </p>
+    <p>
+        The description dialog wraps around the image per the css.
+    </p>
+    <p>
+        Each image is a simple jpg type image of original size 400 pixels by 300 pixels.  The purpose of this page is to render the sections correctly regardless of the clientWidth viewing area.
+    </p>
+    <p>
+        The image css property is set to occupy 60 % of the viewport width. The text is set to wrap around the image per the css with any downsizing of the page.
+    </p>
+    <p>
+        Using inspect element, this page can be reduced to about 150 pixels clientWidth and still render to the section correctly.  At 150 pixels and less there will be overflow with the h1 tag at this juncture.
+    </p>
+    <p>
+        With JavaScript, the image property height and section height property height are compared so that when the image height exceeds the section height, the section height property will correct to equal the image height property.
+    </p>
+    <p>
+       Therefore, the footer div will always render below the section container.
+    </p>
+    </section>
+
+</div>
+    <div id="footer" class="clear">
+        footer
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
